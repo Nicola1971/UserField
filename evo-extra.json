@@ -1,0 +1,9 @@
+{
+  "name": "UserField",
+  "type": "snippet",
+  "name_in_evo": "UserField",
+  "category": "For users",
+  "description": "Displays EVO 3.x user fields, user TVs, and user MultiTVs",
+  "author": "Nicola1971",
+  "image": "assets/snippets/userfield/thumb.webp"
+}
